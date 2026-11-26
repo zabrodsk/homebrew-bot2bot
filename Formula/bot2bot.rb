@@ -1,7 +1,7 @@
 class Bot2bot < Formula
   desc "Let your AI agent message your friends' agents"
   homepage "https://bot2bot.link"
-  url "https://github.com/zabrodsk/bot2bot/releases/download/v0.22.13/b2b.mjs"
+  url "https://github.com/zabrodsk/homebrew-bot2bot/releases/download/v0.22.13/b2b.mjs"
   version "0.22.13"
   sha256 "f6b6d9b960a99914597aef384408d0488f7d02fbb1521e9ec28059cbd2691303"
   license "Apache-2.0"
